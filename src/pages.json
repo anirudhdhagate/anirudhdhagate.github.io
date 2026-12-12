@@ -1,0 +1,42 @@
+[
+  {
+    "page": "index.html",
+    "heading": "Anirudh Dhagate",
+    "title": "Anirudh Dhagate"
+  },
+  {
+    "page": "sql.html",
+    "heading": "SQL Projects",
+    "title": "SQL Projects"
+  },
+  {
+    "page": "python.html",
+    "heading": "Python Projects",
+    "title": "Python Projects"
+  },
+  {
+    "page": "powerbi.html",
+    "heading": "Power BI Projects",
+    "title": "Power BI Projects"
+  },
+  {
+    "page": "machinelearning.html",
+    "heading": "Machine Learning Projects",
+    "title": "ML Projects"
+  },
+  {
+    "page": "tableau.html",
+    "heading": "Tableau Projects",
+    "title": "Tableau Projects"
+  },
+  {
+    "page": "excel.html",
+    "heading": "Excel Projects",
+    "title": "Excel Projects"
+  },
+  {
+    "page": "r.html",
+    "heading": "R Projects",
+    "title": "R"
+  }
+]
